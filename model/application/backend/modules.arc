@@ -330,6 +330,8 @@ elements:
       - type: aggregation
         target: git-host-github
       - type: aggregation
+        target: git-host-gitlab
+      - type: aggregation
         target: merge
       - type: aggregation
         target: service-support
@@ -499,6 +501,8 @@ elements:
     relations:
       - type: serving
         target: git-host-github
+      - type: serving
+        target: git-host-gitlab
 
   git-host-github:
     type: application-component
@@ -509,6 +513,17 @@ elements:
       module-kind: core
       repository: nkurgachev/archicode
       path: git-host-github
+      technology: "Java 25, the JDK's HTTP client, Jackson, GraphQL"
+
+  git-host-gitlab:
+    type: application-component
+    name: GitLab adapter
+    description: "The GitLab host adapter and its configuration. It uses GitLab's REST and GraphQL APIs for token identity, repository permissions and default branches, and the merge requests of a model's branches with their conversation and reviews. The model service takes it at run time only."
+    properties:
+      realization-status: develop
+      module-kind: core
+      repository: nkurgachev/archicode
+      path: git-host-gitlab
       technology: "Java 25, the JDK's HTTP client, Jackson, GraphQL"
 
   linked-credential:

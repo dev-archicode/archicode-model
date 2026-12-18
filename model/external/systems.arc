@@ -30,6 +30,11 @@ elements:
         name: REST and GraphQL APIs
         description: "Says, through its REST and GraphQL APIs, whose a token is, when it expires and what an account may do with a repository, and holds the pull requests of a model's branches with their conversation and reviews"
         specialization: https
+      - type: serving
+        target: application.backend.git-host-gitlab
+        name: REST and GraphQL APIs
+        description: "Says, through its REST and GraphQL APIs, whose a token is and what an account may do with a repository, and holds the merge requests of a model's branches with their conversation and reviews"
+        specialization: https
       - type: realization
         target: motivation.git-is-the-source-of-truth
 
