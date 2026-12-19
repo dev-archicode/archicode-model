@@ -380,11 +380,11 @@ elements:
     type: application-interface
     name: Models API
     specialization: "rest api"
-    description: "The models the person can read, on every git host they linked; one model's summary — its counts and top-level packages, read at the head — and the recent history of its branch."
+    description: "Signed-in users can discover the supported notations before connecting a model. The API lists readable models across linked Git hosts and shows each model's counts and top-level packages at the branch head, along with recent branch history."
     properties:
       realization-status: develop
       protocol: HTTP
-      endpoint: /api/v1/models
+      endpoint: "/api/v1/models, /api/v1/models/setup/notations"
     relations:
       - type: serving
         target: application.edge.gateway
