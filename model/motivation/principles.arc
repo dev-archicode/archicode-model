@@ -49,8 +49,8 @@ elements:
 
   declared-appearance:
     type: principle
-    name: Appearance is declared, never painted
-    description: "Every colour traces back to a rule, so a diagram can explain why it looks the way it does."
+    name: Appearance is declared
+    description: "Rules determine the appearance of model elements and relations. Graphical notes, groups and connections may override individual style properties in their own view."
     properties:
       number: 6
     relations:
